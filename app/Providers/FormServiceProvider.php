@@ -1,0 +1,32 @@
+<?php
+
+namespace App\Providers;
+
+use Illuminate\Support\ServiceProvider;
+use Form;
+
+class FormServiceProvider extends ServiceProvider
+{
+    /**
+     * Register services.
+     *
+     * @return void
+     */
+    public function register()
+    {
+
+    }
+
+    /**
+     * Bootstrap services.
+     *
+     * @return void
+     */
+    public function boot()
+    {
+        Form::component('bsText', 'components.form.text', ['name', 'label', 'value' => null, 'attributes' => []]);
+        Form::component('bsPassword', 'components.form.password', ['name', 'label', 'value' => null, 'attributes' => []]);
+        Form::component('bsTextArea', 'components.form.textarea', ['name', 'label', 'value' => null, 'attributes' => []]);
+        Form::component('bsCheckbox', 'components.form.checkbox', ['name', 'label', 'checked', 'value' => null, 'attributes' => []]);
+    }
+}

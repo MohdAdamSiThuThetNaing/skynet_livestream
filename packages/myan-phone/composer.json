@@ -1,0 +1,26 @@
+{
+    "name": "tintnaingwin/myan-phone",
+    "description": "To check valid myanmar mobile numbers, get mobile operator's name, sanitize mobile numbers and get mobile network types.",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Tintnaingwin\\MyanPhone\\": "src/"
+        }
+    },
+    "minimum-stability": "dev",
+    "require": {},
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Tintnaingwin\\MyanPhone\\MyanPhoneServiceProvider"
+            ],
+            "aliases": {
+                "MyanPhone": "Tintnaingwin\\MyanPhone\\Facades\\MyanPhone"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "prefer-stable": true
+}

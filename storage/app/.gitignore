@@ -1,0 +1,5 @@
+*
+!assets/
+!public/
+!.gitignore
+!geoip.mmdb

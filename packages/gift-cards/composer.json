@@ -1,0 +1,26 @@
+{
+    "name": "tintnaingwin/gift-cards",
+    "description": "gift cards",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Tintnaingwin\\GiftCards\\": "src/"
+        }
+    },
+    "minimum-stability": "dev",
+    "require": {},
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Tintnaingwin\\GiftCards\\GiftCardsServiceProvider"
+            ],
+            "aliases": {
+                "GiftCards": "Tintnaingwin\\GiftCards\\Facades\\GiftCards"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "prefer-stable": true
+}

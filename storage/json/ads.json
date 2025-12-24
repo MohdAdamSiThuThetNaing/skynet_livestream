@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Home Banner",
+        "page": "home",
+        "url": "https://www.premierleague.com",
+        "is_active": true
+    },
+    {
+        "name": "News1",
+        "page": "news",
+        "url": "https://www.premierleague.com",
+        "is_active": true
+    },
+    {
+        "name": "News2",
+        "page": "news",
+        "url": "https://www.premierleague.com",
+        "is_active": true
+    },
+    {
+        "name": "News3",
+        "page": "news",
+        "url": "https://www.premierleague.com",
+        "is_active": true
+    },
+    {
+        "name": "Team Profile1",
+        "page": "team-profile",
+        "url": "https://www.premierleague.com",
+        "is_active": true
+    },
+    {
+        "name": "Team Profile2",
+        "page": "team-profile",
+        "url": "https://www.premierleague.com",
+        "is_active": true
+    },
+    {
+        "name": "Team Profile3",
+        "page": "team-profile",
+        "url": "https://www.premierleague.com",
+        "is_active": true
+    },
+    {
+        "name": "Video",
+        "page": "video",
+        "url": "https://www.premierleague.com",
+        "is_active": true
+    }
+]
